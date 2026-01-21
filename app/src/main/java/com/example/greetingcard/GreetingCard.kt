@@ -1,6 +1,7 @@
 package com.example.greetingcard
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -10,6 +11,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -26,6 +28,7 @@ import androidx.compose.material.icons.rounded.Menu
 import androidx.compose.material.icons.rounded.Phone
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material3.Icon
+import androidx.compose.ui.graphics.Color
 
 
 @Preview(showBackground = true, showSystemUi = true)
@@ -49,17 +52,20 @@ fun GreetingCardContent() {
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
 
-            Image(
-                painter = painterResource(R.drawable.ic_launcher_foreground),
-                contentDescription = null,
-                modifier = Modifier
-                    .width(200.dp)
-                    .height(200.dp)
+            Box(modifier = Modifier.background(Color(0xff263f6c),shape = RoundedCornerShape(percent = 50) ).padding(16.dp)) {
+                Image(
+                    painter = painterResource(R.drawable.android_logo),
+                    contentDescription = null,
+                    modifier = Modifier
+                        .width(200.dp)
+                        .height(200.dp)
 
-            )
+                )
+            }
 
             Column(
-                horizontalAlignment = Alignment.CenterHorizontally
+                horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier.padding(top = 30.dp)
             ) {
                 Text(
                     text = "Juan Camilo Cuenca Sepulveda",
@@ -68,14 +74,16 @@ fun GreetingCardContent() {
                 )
                 Text(
                     text = "Ingeniero en Sistemas y Computación",
-                    fontSize = 20.sp
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = Color(0xFFFFFFFF)
                 )
             }
 
 
             Column(
                 modifier = Modifier
-                    .padding(top = 70.dp)
+                    .padding(top = 170.dp)
                     .fillMaxWidth(),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
@@ -90,7 +98,8 @@ fun GreetingCardContent() {
                         Icon(Icons.Rounded.Phone, contentDescription = null)
                         Text(
                             text = "+57 3243978575",
-                            modifier = Modifier.padding(start = 8.dp)
+                            modifier = Modifier.padding(start = 8.dp),
+                                    color = Color(0xFFFFFFFF)
                         )
                     }
 
@@ -98,7 +107,8 @@ fun GreetingCardContent() {
                         Icon(Icons.Rounded.Email, contentDescription = null)
                         Text(
                             text = "camilocuencadev@gmail.com",
-                            modifier = Modifier.padding(start = 8.dp)
+                            modifier = Modifier.padding(start = 8.dp),
+                            color = Color(0xFFFFFFFF)
                         )
                     }
 
@@ -106,7 +116,8 @@ fun GreetingCardContent() {
                         Icon(Icons.Rounded.Share, contentDescription = null)
                         Text(
                             text = "@CamiloCuencaDev",
-                            modifier = Modifier.padding(start = 8.dp)
+                            modifier = Modifier.padding(start = 8.dp),
+                            color = Color(0xFFFFFFFF)
                         )
                     }
                 }
