@@ -19,7 +19,7 @@ import androidx.compose.ui.unit.sp
 
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
-fun DetailScreenTask(modifier: Modifier = Modifier){
+fun DetailScreenTask(modifier: Modifier = Modifier) {
     Column(
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -30,26 +30,26 @@ fun DetailScreenTask(modifier: Modifier = Modifier){
 
         Text(
             text = "All tasks completed",
-            modifier = Modifier.padding(vertical = 24.dp , horizontal = 8.dp),
+            modifier = Modifier.padding(vertical = 24.dp, horizontal = 8.dp),
             fontWeight = FontWeight.Bold
         )
 
         Text(
             text = "Nice work!",
-            modifier = Modifier.padding(vertical = 24.dp , horizontal = 8.dp),
+            modifier = Modifier.padding(vertical = 24.dp, horizontal = 8.dp),
             fontSize = 16.sp,
 
-        )
+            )
     }
 }
 
 @Composable
-fun ImageTask(modifier: Modifier = Modifier){
+fun ImageTask(modifier: Modifier = Modifier) {
     val image = painterResource(R.drawable.ic_task_completed)
     Box(
         modifier = modifier,
         contentAlignment = Alignment.Center
-    ){
+    ) {
         Image(
             painter = image,
             contentDescription = null,

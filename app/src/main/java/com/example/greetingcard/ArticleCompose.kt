@@ -28,16 +28,20 @@ fun DetailScreenArticle(modifier: Modifier = Modifier) {
     ) {
         BannerImage(modifier = Modifier.fillMaxWidth())
         Title(text = stringResource(R.string.title_Text), modifier = Modifier.fillMaxWidth())
-        TestDescription(text = stringResource(R.string.description), modifier = Modifier.fillMaxWidth())
-        TestDescription(text = stringResource(R.string.LongText), modifier = Modifier.fillMaxWidth()
+        TestDescription(
+            text = stringResource(R.string.description),
+            modifier = Modifier.fillMaxWidth()
+        )
+        TestDescription(
+            text = stringResource(R.string.LongText), modifier = Modifier.fillMaxWidth()
         )
     }
 
 }
 
 @Composable
-fun BannerImage(modifier: Modifier = Modifier){
-    val image = painterResource( R.drawable.bg_compose_background )
+fun BannerImage(modifier: Modifier = Modifier) {
+    val image = painterResource(R.drawable.bg_compose_background)
     Box(modifier = modifier) {
         Image(
             painter = image,
@@ -52,7 +56,7 @@ fun BannerImage(modifier: Modifier = Modifier){
 }
 
 @Composable
-fun Title(text: String ,modifier:  Modifier = Modifier){
+fun Title(text: String, modifier: Modifier = Modifier) {
     Text(
         text = text,
         fontSize = 24.sp,
@@ -63,7 +67,7 @@ fun Title(text: String ,modifier:  Modifier = Modifier){
 
 
 @Composable
-fun TestDescription(text: String ,modifier:  Modifier = Modifier){
+fun TestDescription(text: String, modifier: Modifier = Modifier) {
     Column(
         verticalArrangement = Arrangement.SpaceAround,
         modifier = modifier.padding(16.dp)
